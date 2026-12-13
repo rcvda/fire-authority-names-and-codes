@@ -1,8 +1,19 @@
-# Licence
+Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Data in this repository is published under the Open Government Licence v3.0 (OGL).
+The compiled dataset in this repository is licensed under the Creative Commons Attribution
+4.0 International Licence. You are free to share and adapt it for any purpose, provided you
+give appropriate credit (see CITATION.cff), provide a link to the licence, and indicate if
+changes were made.
 
-It is derived from openly-licensed public sources — the Find That Charity register, ONS geography, the UK government-organisation register (GB-GOR), and Home Office / Local Government Association / Association of Police and Crime Commissioners governance sources — all OGL.
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Contains public sector information licensed under the Open Government Licence v3.0.
-See https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Attribution: Peter Neal (ORCID 0009-0005-8101-5785), published by Redcar & Cleveland
+Voluntary Development Agency (RCVDA).
+
+Underlying sources carry their own licences and are acknowledged here and in README.md:
+
+This register is derived from openly-licensed public sources — the Find That Charity register, ONS geography, the UK government-organisation register (GB-GOR), and Home Office / Local Government Association / Association of Police and Crime Commissioners governance sources. Those sources are Crown copyright, released under the Open Government Licence v3.0. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+The RCVDA coding scheme and the compilation are RCVDA's own work and are the part licensed
+CC BY 4.0 above. The underlying Crown material remains under the OGL; a CC-BY attribution
+also satisfies the OGL attribution requirement, as both are attribution-only.
